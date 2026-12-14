@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090807">
+  <meta name="description" content="Olimpus & CIA — flores eternas, ramos personalizados y decoración floral. Creamos detalles que permanecen.">
+  <title>Olimpus & CIA | Flores eternas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="inicio">
+    <a class="brand" href="#inicio" aria-label="Olimpus & CIA, inicio">
+      <img src="logo-olimpus.png" alt="Logo de Olimpus & CIA">
+    </a>
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a><a href="#nosotros">Nosotros</a><a href="#catalogo">Catálogo</a>
+      <a href="#servicios">Servicios</a><a href="#galeria">Galería</a><a class="nav-cta" href="#contacto">Contáctanos</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-glow"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow"><span></span> FLORES ETERNAS · DETALLES QUE PERMANECEN <span></span></p>
+        <h1>La belleza de las flores,<br><em>para siempre.</em></h1>
+        <p class="hero-copy">Creamos flores eternas, ramos y decoraciones para transformar momentos especiales en recuerdos que perduran.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#catalogo">Explorar catálogo</a>
+          <a class="text-link" href="https://www.instagram.com/olimpuscia/" target="_blank" rel="noopener">Visítanos en Instagram ↗</a>
+        </div>
+      </div>
+      <div class="hero-image-wrap reveal">
+        <img src="ramo-buchon.jpg" alt="Ramo buchón de rosas eternas rojas y rosadas">
+        <div class="image-caption"><span>OLIMPUS & CIA</span><span>FLORES ETERNAS</span></div>
+      </div>
+      <div class="hero-bottom"><span>DISEÑOS CON PERSONALIDAD</span><span>DESDE 2021</span></div>
+    </section>
+
+    <section class="intro section" id="nosotros">
+      <div class="section-kicker">01 — NUESTRA ESENCIA</div>
+      <div class="intro-grid">
+        <h2>Un detalle que<br><em>nunca se marchita.</em></h2>
+        <div class="intro-text">
+          <p class="lead">En Olimpus & CIA creemos que los momentos especiales merecen quedarse contigo.</p>
+          <p>Desde aproximadamente 2021, damos vida a flores eternas, arreglos y decoraciones pensados para regalar, decorar y expresar aquello que a veces las palabras no alcanzan a decir.</p>
+          <a class="underlined-link" href="#contacto">Conversemos sobre tu idea <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog section" id="catalogo">
+      <div class="section-heading">
+        <div><div class="section-kicker">02 — DESCUBRE NUESTRAS FLORES</div><h2>Nuestro <em>catálogo</em></h2></div>
+        <p>Encuentra ese detalle especial o inspírate para crear uno a tu manera.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filtrar catálogo">
+        <button class="filter active" data-filter="todos">Todo</button>
+        <button class="filter" data-filter="flores">Flores</button>
+        <button class="filter" data-filter="ramos">Ramos</button>
+        <button class="filter" data-filter="arreglos">Arreglos</button>
+      </div>
+      <div class="product-grid">
+        <article class="product-card reveal" data-category="flores">
+          <div class="product-image"><img src="rosas-xl.jpg" alt="Rosas eternas rojas tamaño XL"><span class="product-number">01</span></div>
+          <div class="product-info"><div><h3>Rosas XL</h3><p>Rosas eternas de gran tamaño.</p></div><a class="product-link" href="#contacto" aria-label="Consultar por Rosas XL">↗</a></div>
+        </article>
+        <article class="product-card reveal" data-category="flores">
+          <div class="product-image"><img src="girasoles-l.jpg" alt="Girasoles eternos amarillos"><span class="product-number">02</span></div>
+          <div class="product-info"><div><h3>Girasoles</h3><p>Jumbo de 30 cm, XL de 20 cm y tamaño normal. También en tamaño L.</p></div><a class="product-link" href="#contacto" aria-label="Consultar por girasoles">↗</a></div>
+        </article>
+        <article class="product-card reveal" data-category="flores">
+          <div class="product-image"><img src="iris.jpg" alt="Iris eterno azul"><span class="product-number">03</span></div>
+          <div class="product-info"><div><h3>Iris</h3><p>Flores eternas para dar un toque especial.</p></div><a class="product-link" href="#contacto" aria-label="Consultar por iris">↗</a></div>
+        </article>
+        <article class="product-card reveal" data-category="flores">
+          <div class="product-image"><img src="peonias-amarillas.jpg" alt="Peonías eternas amarillas"><span class="product-number">04</span></div>
+          <div class="product-info"><div><h3>Peonías</h3><p>Disponibles para crear arreglos llenos de color.</p></div><a class="product-link" href="#contacto" aria-label="Consultar por peonías">↗</a></div>
+        </article>
+        <article class="product-card reveal" data-category="flores">
+          <div class="product-image"><img src="flores-rojas.jpg" alt="Flores eternas rojas decorativas"><span class="product-number">05</span></div>
+          <div class="product-info"><div><h3>Lilium y otras flores</h3><p>Consulta por lilium, calas, rosas D, rosas R y más variedades.</p></div><a class="product-link" href="#contacto" aria-label="Consultar por flores">↗</a></div>
+        </article>
+        <article class="product-card reveal" data-category="ramos">
+          <div class="product-image"><img src="ramo-buchon.jpg" alt="Ramo buchón de 50 rosas eternas"><span class="product-number">06</span></div>
+          <div class="product-info"><div><h3>Ramo buchón</h3><p>Un diseño protagonista con 50 rosas D.</p></div><a class="product-link" href="#contacto" aria-label="Consultar por ramo buchón">↗</a></div>
+        </article>
+        <article class="product-card reveal" data-category="ramos">
+          <div class="product-image"><img src="ramo-florero.jpg" alt="Ramo de rosas eternas para florero"><span class="product-number">07</span></div>
+          <div class="product-info"><div><h3>Ramos para floreros</h3><p>Ramos de rosas D ideales para floreros y decoración.</p></div><a class="product-link" href="#contacto" aria-label="Consultar por ramos para floreros">↗</a></div>
+        </article>
+        <article class="product-card reveal" data-category="flores">
+          <div class="product-image"><img src="calas.jpg" alt="Calas eternas rosadas"><span class="product-number">08</span></div>
+          <div class="product-info"><div><h3>Calas</h3><p>Flores eternas delicadas y elegantes.</p></div><a class="product-link" href="#contacto" aria-label="Consultar por calas">↗</a></div>
+        </article>
+        <article class="product-card reveal" data-category="arreglos">
+          <div class="product-image"><img src="peonias.jpg" alt="Arreglo de flores eternas"><span class="product-number">09</span></div>
+          <div class="product-info"><div><h3>Arreglos personalizados</h3><p>Composiciones diseñadas según tu gusto y ocasión.</p></div><a class="product-link" href="#contacto" aria-label="Consultar por arreglos personalizados">↗</a></div>
+        </article>
+      </div>
+      <p class="catalog-note">Los productos pueden realizarse en distintos colores y tamaños. Diseños y disponibilidad sujetos a consulta.</p>
+    </section>
+
+    <section class="services section" id="servicios">
+      <div class="section-kicker">03 — MÁS QUE FLORES</div>
+      <div class="services-grid">
+        <div><h2>Detalles que<br><em>transforman espacios.</em></h2><p class="services-copy">Llevamos la creatividad floral más allá de los ramos. Cuéntanos qué tienes en mente y conversemos sobre una propuesta especial.</p><a class="button button-outline" href="#contacto">Cotizar un proyecto</a></div>
+        <div class="service-list">
+          <div class="service-item"><span>01</span><div><h3>Decoración de locales</h3><p>Detalles florales para dar personalidad a espacios comerciales.</p></div><b>↗</b></div>
+          <div class="service-item"><span>02</span><div><h3>Coronas y arreglos</h3><p>Composiciones florales para distintas ocasiones.</p></div><b>↗</b></div>
+          <div class="service-item"><span>03</span><div><h3>Diseños personalizados</h3><p>Colores, tamaños y estilos que se adaptan a tu idea.</p></div><b>↗</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery section" id="galeria">
+      <div class="section-heading"><div><div class="section-kicker">04 — INSPIRACIÓN</div><h2>Un mundo de <em>detalles</em></h2></div><p>Una pequeña muestra de nuestras flores eternas.</p></div>
+      <div class="gallery-grid">
+        <img src="rosas-xl.jpg" alt="Rosas eternas rojas">
+        <img src="girasoles-l.jpg" alt="Girasoles eternos">
+        <img src="ramo-buchon.jpg" alt="Ramo buchón">
+        <img src="iris.jpg" alt="Iris eterno">
+      </div>
+      <a class="instagram-link" href="https://www.instagram.com/olimpuscia/" target="_blank" rel="noopener">Descubre más en Instagram <span>↗</span></a>
+    </section>
+
+    <section class="contact section" id="contacto">
+      <div class="contact-inner">
+        <div class="section-kicker">05 — HAGAMOS ALGO ESPECIAL</div>
+        <h2>Tu próxima historia<br>comienza con <em>una flor.</em></h2>
+        <p>¿Buscas un regalo, un arreglo o una decoración personalizada? Escríbenos y cuéntanos tu idea.</p>
+        <a class="button button-gold" href="https://www.instagram.com/olimpuscia/" target="_blank" rel="noopener">Consultar por Instagram ↗</a>
+        <span class="contact-foot">OLIMPUS & CIA · FLORES ETERNAS · DESDE 2021</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#inicio" class="footer-brand">Olimpus <span>&</span> CIA</a>
+    <p>Flores eternas. Detalles que permanecen.</p>
+    <a href="https://www.instagram.com/olimpuscia/" target="_blank" rel="noopener">@olimpuscia ↗</a>
+    <small>© <span id="year"></span> Olimpus & CIA. Todos los derechos reservados.</small>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
